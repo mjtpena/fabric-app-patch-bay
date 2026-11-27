@@ -1,0 +1,79 @@
+1
+00:00:03,209 --> 00:00:07,151
+On Cyber Monday, a single order can be claimed by a
+
+2
+00:00:07,151 --> 00:00:12,329
+creator, a cashback extension, and a coupon aggregator all at once.
+
+3
+00:00:12,779 --> 00:00:17,661
+Patch Bay renders every partner as a brass studio jack patched down into
+
+4
+00:00:17,661 --> 00:00:22,679
+hourly order sockets, showing which line won and which line got unplugged.
+
+5
+00:00:23,674 --> 00:00:28,694
+Switch to the Contested lens and late-touch coupon poachers hang unplugged with
+
+6
+00:00:28,694 --> 00:00:32,824
+a warning tag while the winning content partner stays patched in.
+
+7
+00:00:33,274 --> 00:00:36,994
+Notice the looped cord on Sora Studio flagging a self-referral
+
+8
+00:00:36,994 --> 00:00:39,814
+and the red tag marking its leaked coupon code.
+
+9
+00:00:40,637 --> 00:00:46,366
+The Today panel ranks what needs attention: contested orders, leaked codes above
+
+10
+00:00:46,366 --> 00:00:53,027
+fifty percent, commissions clearing their thirty-day return hold, and blocked self-referrals.
+
+11
+00:00:53,829 --> 00:00:57,436
+Switching View as to Partner manager brings contested and
+
+12
+00:00:57,436 --> 00:01:00,979
+leaked jacks forward while Finance sees the full ledger.
+
+13
+00:01:01,782 --> 00:01:05,297
+In Cable trace, we can attribute an order
+
+14
+00:01:05,297 --> 00:01:09,412
+where a coupon site clicked after cart creation.
+
+15
+00:01:09,862 --> 00:01:15,177
+Anti-poaching awards the order to the earlier affiliate under late_touch_loss,
+
+16
+00:01:15,177 --> 00:01:19,402
+and caps commission strictly at forty percent of order margin.
+
+17
+00:01:20,251 --> 00:01:25,338
+Code check flags SORA15 at sixty-eight percent leakage across thirty-one uses for
+
+18
+00:01:25,338 --> 00:01:30,991
+immediate rotation, while keeping JULES10 in watch mode below the twenty-five-use minimum.
+
+19
+00:01:31,792 --> 00:01:35,956
+Patch Bay: documented attribution, margin-capped tiers, and
+
+20
+00:01:35,956 --> 00:01:39,202
+zero commission leaked to poachers or returns.
